@@ -9,6 +9,11 @@ AI-based Metaverse Application 텀프로젝트
 
 Ubuntu 22.04, ROS 2 Humble
 
+## 영상
+
+- [최종 시연 (3배속)](media/final_demo_3x.mp4)
+- [복도 가림 실험, 궤적 비교 (4배속)](media/occlusion_corridor.mp4)
+
 ## 로봇 PC
 
 외부 패키지: lidar_localization_ros2, ndt_omp_ros2, ouster-ros, ros2_socketcan
