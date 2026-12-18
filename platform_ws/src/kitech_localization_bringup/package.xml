@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>kitech_localization_bringup</name>
+  <version>0.1.0</version>
+  <description>Ouster localization bringup and KitechNav publisher.</description>
+  <maintainer email="maintainer@kitech.re.kr">KITECH</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>pkg-config</build_depend>
+  <depend>libproj-dev</depend>
+  <depend>diagnostic_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>kitech_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>tf2</depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>lidar_localization_ros2</exec_depend>
+  <exec_depend>ouster_ros</exec_depend>
+  <depend>tf2_ros</depend>
+  <depend>sensor_msgs</depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

@@ -1,0 +1,9 @@
+uint8 loop_rate
+float32 forward_path_length
+float32 rear_path_length
+float32 path_resolution
+float32 additional_path_length
+float32 path_min_dist_point_search_range
+string path_json
+float32 left_lane_width
+float32 right_lane_width

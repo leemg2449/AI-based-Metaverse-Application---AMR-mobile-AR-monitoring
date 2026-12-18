@@ -1,0 +1,16 @@
+uint8 loop_rate
+
+float32 vehicle_init_target_spd
+float32 vehicle_init_wheel_base
+float32 vehicle_init_max_steer
+float32 vehicle_init_path_preview_dist
+
+float32 lqr_param_cf
+float32 lqr_param_cr
+float32 lqr_param_m
+float32 lqr_param_iz
+float32 lqr_param_lf
+float32 lqr_param_lr
+float32 lqr_param_q_1
+float32 lqr_param_q_3
+float32 lqr_param_r

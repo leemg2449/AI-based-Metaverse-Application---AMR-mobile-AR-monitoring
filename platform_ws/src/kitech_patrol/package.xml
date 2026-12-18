@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>kitech_patrol</name>
+  <version>0.1.0</version>
+  <description>Waypoint route editor and straight-line Husky patrol controller</description>
+  <maintainer email="kitech@localhost.localdomain">KITECH</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+  <build_depend>qtbase5-dev</build_depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>rviz_common</depend>
+  <depend>rviz_rendering</depend>
+  <depend>rviz_ogre_vendor</depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>diagnostic_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <depend>std_msgs</depend>
+  <exec_depend>interactive_markers</exec_depend>
+  <exec_depend>kitech_msgs</exec_depend>
+  <exec_depend>kitech_patrol_interfaces</exec_depend>
+  <exec_depend>python3-tk</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch_xml</exec_depend>
+  <exec_depend>kitech_localization_bringup</exec_depend>
+  <exec_depend>kitech_can</exec_depend>
+  <exec_depend>ros2_socketcan</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

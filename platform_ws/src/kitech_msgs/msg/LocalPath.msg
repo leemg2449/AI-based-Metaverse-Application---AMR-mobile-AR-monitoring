@@ -1,0 +1,18 @@
+float64 lpp_available
+float64 poly_x_4th_coefficient
+float64 poly_x_3rd_coefficient
+float64 poly_x_2nd_coefficient
+float64 poly_x_1st_coefficient
+float64 poly_x_0th_coefficient
+float64 poly_y_4th_coefficient
+float64 poly_y_3rd_coefficient
+float64 poly_y_2nd_coefficient
+float64 poly_y_1st_coefficient
+float64 poly_y_0th_coefficient
+
+float32 path_length
+
+float64 obs_dist_front
+float64 obs_dist_side_front
+float64 obs_dist_side_rear
+float64[] obs_dist_interr

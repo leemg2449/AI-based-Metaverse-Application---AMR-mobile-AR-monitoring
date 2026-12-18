@@ -1,0 +1,25 @@
+cmake_minimum_required(VERSION 3.8)
+project(kitech_patrol)
+
+find_package(ament_cmake REQUIRED)
+find_package(ament_cmake_python REQUIRED)
+find_package(pluginlib REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(rviz_common REQUIRED)
+find_package(rviz_rendering REQUIRED)
+find_package(rviz_ogre_vendor REQUIRED)
+find_package(std_msgs REQUIRED)
+find_package(Qt5 REQUIRED COMPONENTS Gui)
+
+add_library(patrol_status_overlay SHARED src/patrol_status_overlay.cpp)
+target_compile_features(patrol_status_overlay PRIVATE cxx_std_17)
+ament_target_dependencies(patrol_status_overlay pluginlib rclcpp rviz_common rviz_rendering std_msgs)
+target_link_libraries(patrol_status_overlay Qt5::Gui rviz_ogre_vendor::OgreOverlay)
+pluginlib_export_plugin_description_file(rviz_common plugins.xml)
+
+ament_python_install_package(${PROJECT_NAME})
+install(TARGETS patrol_status_overlay LIBRARY DESTINATION lib)
+install(PROGRAMS scripts/patrol scripts/patrol_rviz scripts/route_editor DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY config launch DESTINATION share/${PROJECT_NAME}
+  PATTERN "__pycache__" EXCLUDE)
+ament_package()

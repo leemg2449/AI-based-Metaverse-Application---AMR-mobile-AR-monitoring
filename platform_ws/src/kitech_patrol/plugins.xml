@@ -1,0 +1,7 @@
+<library path="patrol_status_overlay">
+  <class name="kitech_patrol/StatusOverlay"
+         type="kitech_patrol::PatrolStatusDisplay"
+         base_class_type="rviz_common::Display">
+    <description>Shows patrol status text over the RViz main view.</description>
+  </class>
+</library>

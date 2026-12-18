@@ -1,0 +1,26 @@
+kitech_can:
+  ros__parameters:
+    loop_rate: 20
+    target_path_idx: 0
+
+    wheelbase_m: 0.512
+    effective_track_m: 0.555
+
+    steer_sign: 1.0
+    steer_offset_deg: 0.0
+
+    raw_per_mps: 100.0
+    max_raw_velocity: 50
+    allow_reverse: false
+
+    command_timeout_sec: 0.20
+    rf_timeout_sec: 0.50
+    nav_timeout_sec: 0.20
+    debug_timeout_sec: 0.20
+
+    require_rf_auto: true
+    require_nav: false
+    require_debug: false
+    require_path_drive_mode: false
+
+    transmit_enabled: false

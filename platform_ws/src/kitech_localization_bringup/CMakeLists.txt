@@ -1,0 +1,26 @@
+cmake_minimum_required(VERSION 3.8)
+project(kitech_localization_bringup)
+
+find_package(ament_cmake REQUIRED)
+find_package(diagnostic_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(kitech_msgs REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(tf2 REQUIRED)
+find_package(tf2_ros REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(PROJ REQUIRED IMPORTED_TARGET proj)
+
+add_executable(kitech_nav_publisher src/kitech_nav_publisher.cpp)
+target_compile_features(kitech_nav_publisher PRIVATE cxx_std_17)
+ament_target_dependencies(kitech_nav_publisher diagnostic_msgs geometry_msgs kitech_msgs rclcpp sensor_msgs tf2)
+target_link_libraries(kitech_nav_publisher PkgConfig::PROJ)
+
+add_executable(platform_cloud_filter src/platform_cloud_filter.cpp)
+target_compile_features(platform_cloud_filter PRIVATE cxx_std_17)
+ament_target_dependencies(platform_cloud_filter rclcpp sensor_msgs tf2 tf2_ros)
+
+install(TARGETS kitech_nav_publisher platform_cloud_filter DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY launch DESTINATION share/${PROJECT_NAME})
+ament_package()
