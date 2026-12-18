@@ -1,0 +1,35 @@
+map_localizer:
+  ros__parameters:
+    cloud_topic: "/ouster/points"
+    map_frame: "map"
+    odom_frame: "odom"
+    base_frame: "base_link"
+    tf_mode: "map_base"
+    planar: true
+    map_voxel: 0.15
+    scan_voxel: 0.25
+    min_range: 0.6
+    max_range: 40.0
+    max_corr: 1.0
+    init_corr: 2.5
+    min_inlier_ratio: 0.45
+    max_jump: 0.6
+    num_threads: 4
+    self_box: [-0.6, 0.6, -0.5, 0.5, -0.1, 1.8]
+    init_x: 0.0
+    init_y: 0.0
+    init_yaw_deg: 0.0
+
+ar_bridge:
+  ros__parameters:
+    pose_topic: "/localization/pose"
+    pose_type: "PoseStamped"
+    path_topic: "/plan"
+    state_topic: ""
+    battery_topic: ""
+    loc_status_topic: "/localization/status"
+    robot_name: "ROBOT 01"
+    map_frame: "map"
+    lookahead: 0.8
+    rate: 10.0
+    path_step: 0.05

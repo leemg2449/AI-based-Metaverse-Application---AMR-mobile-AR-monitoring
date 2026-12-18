@@ -1,0 +1,10 @@
+numpy<2
+scipy
+opencv-python>=4.8,<4.11
+pyyaml
+pyrealsense2
+rosbags==0.10.9
+matplotlib
+kornia
+huggingface-hub
+safetensors

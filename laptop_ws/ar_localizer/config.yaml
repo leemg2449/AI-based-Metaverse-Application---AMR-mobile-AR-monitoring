@@ -1,0 +1,79 @@
+db_path: ~/amr_ar_ws/data/vdb
+occ_points: ~/amr_ar_ws/data/map/map_occ_points.npy
+extrinsics: ~/amr_ar_ws/src/ar_platform/config/extrinsics.yaml
+log_dir: ~/amr_ar_ws/data/logs
+device: cuda
+
+camera:
+  width: 848
+  height: 480
+  fps: 30
+  emitter: false
+  use_imu: true
+  accel_hz: 0
+  gyro_hz: 200
+  serial: ""
+
+vio:
+  use_imu: true
+  gyro_noise_density: 0.000488
+  gyro_random_walk: 0.0000488
+  accel_noise_density: 0.00147
+  accel_random_walk: 0.00147
+  imu_frequency: 200
+  lost_frames_reinit: 5
+
+reloc:
+  period_s: 0.25
+  max_rot_speed_dps: 60
+  max_kpts: 2048
+  retrieval_topk: 4
+  prior_topk: 3
+  prior_radius: 3.0
+  prior_max_angle: 50.0
+  max_candidates: 5
+  match_min_score: 0.2
+  min_inliers: 40
+  min_inlier_ratio: 0.25
+  max_reproj_px: 3.0
+  ransac_px: 4.0
+  ransac_iters: 1000
+
+align:
+  strong_inliers: 150
+  consistent_m: 0.3
+  consistent_deg: 5.0
+  gate_m: 0.5
+  gate_deg: 8.0
+  blend: 0.3
+
+occlusion:
+  map_scale: 4
+  map_splat: 3
+  map_max_depth: 30.0
+  map_margin: 0.12
+  map_margin_rel: 0.02
+  live_margin: 0.08
+  live_margin_rel: 0.03
+  live_max_depth: 6.0
+  floor_margin: 0.06
+  near_clip: 0.15
+
+overlay:
+  path_height: 0.02
+  chevron_spacing: 0.6
+  err_warn: 0.10
+  err_bad: 0.25
+  history_s: 20
+
+ros:
+  state_topic: /ar/state
+  path_topic: /ar/path
+  stale_s: 1.0
+  extrapolate: true
+
+manual_start:
+  x: 0.0
+  y: 0.0
+  yaw_deg: 0.0
+  height: 1.4

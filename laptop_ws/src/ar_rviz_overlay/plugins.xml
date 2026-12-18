@@ -1,0 +1,6 @@
+<library path="ar_rviz_overlay">
+  <class name="ar_rviz_overlay/CameraOverlay" type="ar_rviz_overlay::CameraOverlay"
+         base_class_type="rviz_common::Display">
+    <description>Display the live camera image at the bottom left of the RViz 3D view.</description>
+  </class>
+</library>
