@@ -2,7 +2,7 @@
 
 AI-based Metaverse Application 텀프로젝트
 
-손에 든 RealSense D435i로 로봇과 같은 LiDAR 지도에서 위치를 찾고, 로봇 상태를 카메라 영상 위에 AR로 표시한다.
+손에 든 RealSense D435i로 로봇과 같은 LiDAR 지도에서 위치를 찾고, 로봇 상태를 카메라 영상 위에 AR 표시
 
 - `platform_ws` : 로봇 PC (순찰 주행, LiDAR 측위, PatrolStatus 발행)
 - `laptop_ws` : 노트북 (카메라 측위, AR 표시, 지도/시각 DB 생성)
